@@ -1,0 +1,12 @@
+class Solution:
+    def hammingWeight(self, n: int) -> int:
+        # i = 0
+        # while n:
+        #     i += n & 1
+        #     n >>= 1
+        # return i
+        i = 0
+        while n:
+            n &= n - 1
+            i += 1
+        return i
